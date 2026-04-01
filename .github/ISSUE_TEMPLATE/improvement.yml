@@ -1,0 +1,39 @@
+name: Improvement
+description: Suggest an improvement to an existing feature
+title: "[Improvement] "
+labels: ["improvement"]
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: What exists today?
+      description: Which feature are you referring to?
+      placeholder: Currently, when I do X...
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How could it be better?
+      description: Describe the improvement you'd like
+      placeholder: It would be better if...
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platform?
+      options:
+        - iOS app
+        - PWA (web)
+        - watchOS app
+        - All platforms
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or mockups
+      description: Optional visuals to explain the improvement
+    validations:
+      required: false
